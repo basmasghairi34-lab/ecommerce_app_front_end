@@ -1,0 +1,56 @@
+.about-us {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.about-us h1,
+.about-us h2 {
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.about-us p {
+  margin-bottom: 20px;
+}
+
+.about-us ul {
+  list-style: disc;
+  margin-left: 20px;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 1280px) {
+  .about-us {
+    font-size: 16px;
+  }
+  .about-us p {
+    font-size: 16px;
+  }
+}
+@media (max-width: 1024px) {
+  .about-us {
+    font-size: 15px;
+  }
+  .about-us p {
+    font-size: 15px;
+  }
+}
+@media (max-width: 800px) {
+  .about-us {
+    font-size: 14px;
+  }
+  .about-us p {
+    font-size: 14px;
+  }
+}
+@media (max-width: 500px) {
+  .about-us {
+    font-size: 13px;
+  }
+  .about-us p {
+    font-size: 13px;
+  }
+}
